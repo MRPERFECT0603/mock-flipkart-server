@@ -1,17 +1,18 @@
 spring:
   application:
-    name: EcommerceBackend
+    name: Flipkart
+
 
   datasource:
-    url: ${MYSQL_DATABASE_URL}
-    username: ecommerce_user
-    password: ecommerce_pass
+    url: jdbc:mysql://localhost:3306/flipkart
+    username: root
+    password: root
     driver-class-name: com.mysql.cj.jdbc.Driver
 
   jpa:
     show-sql: true
     hibernate:
-      ddl-auto: create-drop
+      ddl-auto: update
     properties:
       hibernate:
         dialect: org.hibernate.dialect.MySQL8Dialect

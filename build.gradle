@@ -7,7 +7,7 @@ plugins {
 
 group = 'com.projects'
 version = '0.0.1-SNAPSHOT'
-description = 'Ecommerce Backend'
+description = 'Flipkart mock server'
 
 java {
 	toolchain {
